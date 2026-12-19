@@ -21,7 +21,7 @@ internal sealed class SohbetFormu : Form
     {
         AccessibleName = "Konuşma geçmişi", Dock = DockStyle.Fill, ReadOnly = true,
         DetectUrls = false, BackColor = Color.White, ForeColor = Arayuz.Yazi,
-        Font = new Font("Segoe UI", 12), Margin = new Padding(0, 0, 0, 10)
+        Font = new Font("Segoe UI", 10.5f), Margin = new Padding(0, 0, 0, 10)
     };
     private readonly TextBox girdi = new()
     {
@@ -39,6 +39,7 @@ internal sealed class SohbetFormu : Form
     {
         this.servis = servis;
         var govde = Arayuz.Govde(this, "Yerel Sohbet Asistanı", "Ollama ile ders sorularınızı ve takip sorularınızı konuşun.");
+        ClientSize = new Size(900, 675);
         var ayarlar = Arayuz.Satir();
         ayarlar.Padding = new Padding(0, 0, 0, 10);
         model.Items.AddRange(["qwen2.5:0.5b", "qwen2.5:1.5b", "llama3.2:1b"]);
