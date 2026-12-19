@@ -30,7 +30,7 @@ YMH 219 Nesne Tabanlı Programlama dersi için geliştirilen Windows Forms sohbe
 
 ![Ollama bağlantı hatası](docs/screenshots/baglanti-hatasi.png)
 
-Görüntülerde Ollama protokolüne uygun kontrollü servis yanıtı ve bağlantı hatası kullanıldı.
+İlk görüntü yerel `qwen2.5:0.5b` modeliyle alınan gerçek takip yanıtını gösterir. İkinci görüntüde Ollama bağlantı hatası kontrollü olarak canlandırıldı.
 
 ## Bilinen sınırlamalar
 
