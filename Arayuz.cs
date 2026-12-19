@@ -30,7 +30,7 @@ internal static class Arayuz
     {
         form.Text = baslik;
         form.StartPosition = FormStartPosition.CenterScreen;
-        form.ClientSize = new Size(900, 560);
+        form.ClientSize = new Size(900, 635);
         form.MinimumSize = new Size(670, 470);
         form.AutoScaleMode = AutoScaleMode.Dpi;
         form.BackColor = Zemin;
@@ -42,19 +42,20 @@ internal static class Arayuz
             ColumnCount = 1, RowCount = 5
         };
         panel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
-        panel.RowStyles.Add(new RowStyle(SizeType.Absolute, 74));
+        panel.RowStyles.Add(new RowStyle(SizeType.Absolute, 96));
         panel.RowStyles.Add(new RowStyle(SizeType.AutoSize));
         panel.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
         panel.RowStyles.Add(new RowStyle(SizeType.AutoSize));
         panel.RowStyles.Add(new RowStyle(SizeType.AutoSize));
         var header = new Panel { Dock = DockStyle.Fill, Margin = Padding.Empty };
-        header.Controls.Add(new Label
+        var title = new Label
         {
             Text = baslik, AutoSize = true, Font = new Font("Segoe UI", 23, FontStyle.Bold),
             Location = new Point(0, 0)
-        });
+        };
+        header.Controls.Add(title);
         var subtitle = Etiket(aciklama);
-        subtitle.Location = new Point(2, 43);
+        subtitle.Location = new Point(2, title.PreferredHeight + 4);
         header.Controls.Add(subtitle);
         panel.Controls.Add(header, 0, 0);
         form.Controls.Add(panel);
